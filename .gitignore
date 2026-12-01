@@ -7,3 +7,5 @@
 [Aa]ndroid/
 [Ee]xport/*/
 [Ee]xport/_mac*
+# FunnyGames immutable web build
+/dist/
