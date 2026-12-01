@@ -127,7 +127,7 @@ try {
   );
   await cp(
     path.join(root, "src/menu/MenuTitle.tscn"),
-    path.join(output, "licenses/PROJECT-AND-ASSET-CREDITS.tscn"),
+    path.join(output, "licenses/PROJECT-AND-ASSET-CREDITS.txt"),
   );
   const origin = execFileSync("git", ["remote", "get-url", "origin"], {
     cwd: root,
